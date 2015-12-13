@@ -1,0 +1,69 @@
+### 登入
+`login(String userName, String password)`
+
+`register(String userName, String password, Role role, String email, int graduateYear, byte[] image)`
+
+`forgetPassword(String userName)`
+
+### 課程列表
+`queryCourses()`
+
+`createCourse(String courseName, int year, int semester, int[] studentIds)`
+
+`removeCourse(int courseId)`
+
+### 課程頁面 (顯示該課程所有考試)
+`queryExams(int courseId)`
+
+`createExam(int courseId, String examName, List<Problem> problems, Date begin, int durationInMinutes)`
+
+`removeExam(int courseId, int examId)`
+
+`queryStudents(int courseId)`
+
+### 考試中
+`queryHistoryMessages(int courseId, int examId)`
+
+`sendMessage(int courseId, int examId, String message)`
+
+`getSnapshots(int courseId, int examId, int studentId)`
+
+`requestCurrentSnapshot(int courseId, int examId, int studentId)`
+
+`startMonitor(int courseId, int examId, int studentId)`
+
+`stopMonitor(int courseId, int examId, int studentId)`
+
+`pauseExam(int courseId, int examId)`
+
+`resumeExam(int courseId, int examId)`
+
+`haltExam(int courseId, int examId)`
+
+`extendExam(int courseId, int examId, int extendMinutes)`
+
+### 閱卷
+`getSnapshots(int courseId, int examId, int studentId)`
+
+`getSourceCode(int courseId, int examId, int problemId, int studentId)`
+
+`getStudentResult(int courseId, int examId, int problemId, int studentId)`
+
+`scoreAndComment(int courseId, int examId, int problemId, int studentId, int score, String comment)`
+
+`scoreAndComment(int courseId, int examId, int studentId, int score, String comment)`
+
+`finishScoring(int courseId, int examId)`
+
+### 單次考試結果
+`getExamResults(int courseId, int examId)`
+
+`queryStudents(int courseId)`
+
+### 個人資料
+`resetPassword(String password)`
+
+`resetProfilePhoto(byte[] image)`
+
+### 登出
+`logout()`
