@@ -30,7 +30,11 @@
 `queryExamResults(int courseId, int examId)`
 
 ### 個人資料
-`resetPassword(String password)`
+`getProfile()`
+
+`resetPassword(String oldPassword, String newPassword)`
+
+`getProfilePhoto()`
 
 `resetProfilePhoto(byte[] image)`
 
