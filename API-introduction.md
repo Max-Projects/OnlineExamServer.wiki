@@ -4,6 +4,8 @@
 
 `/user/register`: 註冊
 
+`/user/forget-password`: 忘記密碼
+
 `/user/reset-password`: 重設密碼
 
 `/user/<user_id>/profile`: 取得使用者資料
@@ -32,7 +34,9 @@
 
 `/course/<course_id>/exam/<exam_id>/problem/<problem_id>/testdata`: 取得測試資料
 
-`/course/<course_id>/exam/<exam_id>/student/<student_id>/screenshot`: 取得/上傳截圖 (GET/POST)
+`/course/<course_id>/exam/<exam_id>/student/<student_id>/attend`: 加入考試
+
+`/course/<course_id>/exam/<exam_id>/student/<student_id>/snapshot`: 取得/上傳截圖 (GET/POST)
 
 `/course/<course_id>/exam/<exam_id>/student/<student_id>/monitor`: 監控學生
 
