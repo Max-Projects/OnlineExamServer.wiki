@@ -56,12 +56,16 @@
 `finishScoring(int courseId, int examId)`
 
 ### 單次考試結果
-`getExamResults(int courseId, int examId)`
+`queryExamAllResults(int courseId, int examId)`
 
 `queryStudents(int courseId)`
 
 ### 個人資料
-`resetPassword(String password)`
+`getProfile()`
+
+`resetPassword(String oldPassword, String newPassword)`
+
+`getProfilePhoto()`
 
 `resetProfilePhoto(byte[] image)`
 
