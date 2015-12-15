@@ -24,6 +24,8 @@
 
 `/course/<course_id>/exam/add`: 新增考試
 
+`/course/<course_id>/exam/<exam_id>/remove`: 刪除考試
+
 `/course/<course_id>/exam/<exam_id>/problem`: 題目列表
 
 `/course/<course_id>/exam/<exam_id>/problem/add`: 新增題目
