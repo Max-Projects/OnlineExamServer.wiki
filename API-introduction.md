@@ -44,6 +44,8 @@
 
 `/course/<course_id>/exam/<exam_id>/student/<student_id>/snapshot`: 取得/上傳截圖 (GET/POST)
 
+`/course/<course_id>/exam/<exam_id>/student/<student_id>/request-current-snapshot`: 立即取得目前截圖
+
 `/course/<course_id>/exam/<exam_id>/student/<student_id>/monitor`: 監控學生
 
 `/course/<course_id>/exam/<exam_id>/student/<student_id>/monitor/send-key-event`: 傳送被監控學生的 KeyEvent
