@@ -1,7 +1,7 @@
 ### 登入
 `login(String userName, String password)`
 
-`register(String userName, String password, Role role, String email, int graduateYear, byte[] image)`
+`register(String userName, String password, Role role, String studentId, String email, int graduateYear, byte[] image)`
 
 `forgetPassword(String userName)`
 
