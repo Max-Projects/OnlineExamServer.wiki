@@ -64,6 +64,8 @@
 
 `/course/<course_id>/exam/<exam_id>/halt`: 強制終止考試
 
+`/course/<course_id>/exam/<exam_id>/extend`: 延長考試
+
 `/course/<course_id>/exam/<exam_id>/chat/send-message`: 新增留言
 
 `/course/<course_id>/exam/<exam_id>/chat/history`: 留言歷史紀錄
