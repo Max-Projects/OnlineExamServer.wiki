@@ -16,6 +16,8 @@
 
 `/course/create`: 新增課程
 
+`/course/<course_id>/remove`: 刪除課程
+
 `/course/<course_id>/student`: 課程學生列表
 
 `/course/<course_id>/exam`: 考試列表
