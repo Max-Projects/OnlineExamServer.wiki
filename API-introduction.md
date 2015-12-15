@@ -48,7 +48,7 @@
 
 `/course/<course_id>/exam/<exam_id>/student/<student_id>/monitor/start`: 開始監控學生
 
-`/course/<course_id>/exam/<exam_id>/student/<student_id>/monitor/end`: 停止監控學生
+`/course/<course_id>/exam/<exam_id>/student/<student_id>/monitor/stop`: 停止監控學生
 
 `/course/<course_id>/exam/<exam_id>/student/<student_id>/monitor/send-key-event`: 傳送被監控學生的 KeyEvent
 
