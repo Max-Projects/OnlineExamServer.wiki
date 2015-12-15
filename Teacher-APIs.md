@@ -15,7 +15,7 @@
 ### 課程頁面 (顯示該課程所有考試)
 `queryExams(int courseId)`
 
-`createExam(int courseId, String examName, List<Problem> problems, Date begin, int durationInMinutes)`
+`createExam(int courseId, String examName, List<Problem> problems, Timestamp begin, int durationInMinutes)`
 
 `removeExam(int courseId, int examId)`
 
@@ -26,13 +26,13 @@
 
 `sendMessage(int courseId, int examId, String message)`
 
-`getSnapshots(int courseId, int examId, int studentId)`
+`getSnapshots(int courseId, int examId, String studentId)`
 
-`requestCurrentSnapshot(int courseId, int examId, int studentId)`
+`requestCurrentSnapshot(int courseId, int examId, String studentId)`
 
-`startMonitor(int courseId, int examId, int studentId)`
+`startMonitor(int courseId, int examId, String studentId)`
 
-`stopMonitor(int courseId, int examId, int studentId)`
+`stopMonitor(int courseId, int examId, String studentId)`
 
 `pauseExam(int courseId, int examId)`
 
@@ -43,15 +43,15 @@
 `extendExam(int courseId, int examId, int extendMinutes)`
 
 ### 閱卷
-`getSnapshots(int courseId, int examId, int studentId)`
+`getSnapshots(int courseId, int examId, String studentId)`
 
-`getSourceCode(int courseId, int examId, int problemId, int studentId)`
+`getSourceCode(int courseId, int examId, int problemId, String  studentId)`
 
-`getStudentResult(int courseId, int examId, int problemId, int studentId)`
+`getStudentResult(int courseId, int examId, int problemId, String studentId)`
 
-`scoreAndComment(int courseId, int examId, int problemId, int studentId, int score, String comment)`
+`scoreAndComment(int courseId, int examId, int problemId, String studentId, int score, String comment)`
 
-`scoreAndComment(int courseId, int examId, int studentId, int score, String comment)`
+`scoreAndComment(int courseId, int examId, String studentId, int score, String comment)`
 
 `finishScoring(int courseId, int examId)`
 
