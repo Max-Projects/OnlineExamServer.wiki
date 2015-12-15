@@ -56,6 +56,8 @@
 
 `/course/<course_id>/exam/<exam_id>/student/<student_id>/comment`: 取得/上傳該次考試評論 (GET/POST)
 
+`/course/<course_id>/exam/<exam_id>/finish-scoring`: 閱卷完成，凍結成績
+
 `/course/<course_id>/exam/<exam_id>/result`: 考試結果
 
 `/course/<course_id>/exam/<exam_id>/pause`: 暫停考試
