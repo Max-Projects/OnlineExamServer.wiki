@@ -7,6 +7,7 @@
 
 ### 考試列表
 `queryCourses()`
+christine現在沒有設定課程功能
 
 `queryExams(int courseId)`
 
@@ -16,12 +17,14 @@
 `submitSourceCode(int courseId, int examId, int problemId, String sourceCode)`
 
 `queryHistoryMessages(int courseId, int examId)`
+考試中的訊息更新是否也適用此method
 
 `sendMessage(int courseId, int examId, String message)`
 
 `sendSnapshot(int courseId, int examId, byte[] snapshot)`
 
 `getTestData(int courseId, int examId, int problemId)`
+這是取得老師測資吧？
 
 `sendKeyEvent(int courseId, int examId, KeyEvent keyEvent)`
 
