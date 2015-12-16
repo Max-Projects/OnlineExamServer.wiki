@@ -1,21 +1,18 @@
 ### 考試中
 
 UserEvent
-
-  * user_login
-  * user_logout
-
+  * newUserLogin
+  * userLogout
+  * submitCode
+  * compileOK
+  * runOK
 
 ChatEvent
-
-  * newChat
+  * newChatMessage
 
 TestEvent
-
   * pause
-
   * halt
-
   * finish
 
 
