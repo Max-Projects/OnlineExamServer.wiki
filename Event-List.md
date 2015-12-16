@@ -1,15 +1,21 @@
 ### 考試中
 
 UserEvent
-  user_login
-  user_logout
+
+  * user_login
+  * user_logout
+
 
 ChatEvent
-  newChat
+
+  * newChat
 
 TestEvent
-  pause
-  halt
-  finish
+
+  * pause
+
+  * halt
+
+  * finish
 
 
