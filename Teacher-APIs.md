@@ -1,12 +1,32 @@
 ### 登入
 `login(String userName, String password)`
 
+```
+{
+  "role": 角色 (enum Role),
+  "user": 物件 (Teacher or Student)
+}
+```
+
 `register(String userName, String password, Role role, String studentId, String email, int graduateYear, byte[] image)`
 
 `forgetPassword(String userName)`
 
 ### 課程列表
 `queryCourses()`
+
+```
+{
+  "courses": [
+    {
+      "courseName": 課程名稱 (String),
+      "year": 學年度 (int),
+      "semester": 學期 (int),
+      "teacherName": 老師名稱 (String)
+    }, ...
+  ]
+}
+```
 
 `createCourse(String courseName, int year, int semester, List<String> studentIds)`
 
@@ -15,18 +35,69 @@
 ### 課程頁面 (顯示該課程所有考試)
 `queryExams(int courseId)`
 
+```
+{
+  "exams": [
+    {
+      "examName": 考試名稱 (String),
+      "examState": 考試狀態 (enum ExamState),
+      "startTime": 開始時間 (Timestamp),
+      "duration": 考試時長 (int)
+    }, ...
+  ]
+}
+```
+
 `createExam(int courseId, String examName, List<Problem> problems, Timestamp begin, int durationInMinutes)`
 
 `removeExam(int courseId, int examId)`
 
 `queryStudents(int courseId)`
 
+```
+{
+  "students": [
+    {
+      "id": 學號 (String),
+      "name": 姓名 (String),
+      "graduateYear": 畢業年度 (int),
+      "state": 目前狀態 (enum UserState)
+      "profilePhoto": 大頭貼 (byte[])
+    }, ...
+  ]
+}
+```
+
 ### 考試中
 `queryHistoryMessages(int courseId, int examId)`
+
+```
+{
+  "messages": [
+    {
+      "message": 訊息內容 (String),
+      "from": 發話者名稱 (String),
+      "role": 發話者角色 (enum Role),
+      "time": 發話時間 (Timestamp)
+    }, ...
+  ]
+}
+```
 
 `sendMessage(int courseId, int examId, String message)`
 
 `getSnapshots(int courseId, int examId, String studentId)`
+
+```
+{
+  "snapshots": [
+    {
+      "snapshot": 截圖 (byte[]),
+      "time": 截圖時間 (Timestamp)
+    }, ...
+  ]
+}
+```
 
 `requestCurrentSnapshot(int courseId, int examId, String studentId)`
 
@@ -43,35 +114,84 @@
 `extendExam(int courseId, int examId, int extendMinutes)`
 
 ### 閱卷
-`getSnapshots(int courseId, int examId, String studentId)`
-
 `getSourceCode(int courseId, int examId, int problemId, String  studentId)`
 
+```
+{
+  "sourceCode": 程式碼 (String),
+  "fileName": 檔案名稱 (String)
+}
+```
+
 `getStudentResult(int courseId, int examId, int problemId, String studentId)`
+
+```
+{
+  "result": 執行結果 (String)
+}
+```
 
 `scoreAndComment(int courseId, int examId, int problemId, String studentId, int score, String comment)`
 
 `scoreAndComment(int courseId, int examId, String studentId, int score, String comment)`
 
-目前考試只有一題
-
 `finishScoring(int courseId, int examId)`
 
 ### 單次考試結果
-`queryExamAllResults(int courseId, int examId)`
+`queryExamAllResults(int courseId, int examId)` 查詢單一考試所有學生成績
 
-查詢單一考試所有學生成績
+```
+{
+  "students": [
+    {
+      "id": 學號 (String),
+      "name": 姓名 (String),
+      "score": 成績 (String),
+      "comment": 評語 (String)
+    }, ...
+  ]
+}
+```
 
-`queryStudents(int courseId)`
+`queryStudentExamHistory(int courseId, String studentId)` 查詢該生歷次考試結果
 
-查詢該生歷次考試結果
+```
+{
+  "id": 學號 (String),
+  "name" 姓名 (String),
+  "exams": [
+    {
+      "examName": 考試名稱 (String),
+      "startTime": 考試開始時間 (Timestamp),
+      "score": 分數 (int),
+      "comment" 評語 (String)
+    }, ...
+  ]
+}
+```
 
 ### 個人資料
 `getProfile()`
 
+```
+{
+  "id": 學號 (String),
+  "name": 姓名 (String),
+  "userName": 帳號 (String),
+  "email": 電子郵件地址 (String),
+  "graduateYear": 畢業年度 (int)
+}
+```
+
 `resetPassword(String oldPassword, String newPassword)`
 
 `getProfilePhoto()`
+
+```
+{
+  "profilePhoto": 大頭貼 (byte[])
+}
+```
 
 `resetProfilePhoto(byte[] image)`
 
