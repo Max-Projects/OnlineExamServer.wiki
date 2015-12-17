@@ -2,7 +2,7 @@
 
 1. 檢視API傳回值
 
-   如執行結果失敗，系統會將失敗原因儲存於code，content中的值為null。
+   如執行結果失敗，系統會將[失敗原因](OnlineExamServer/OnlineExamSystemAPI/src/org/mislab/api/ErrorCode.java)儲存於code，且content中的值為**null**。
 
    如果執行結果為成功，code值則為OK，使用者可進行步驟2檢視儲存於content中的內容。
 
