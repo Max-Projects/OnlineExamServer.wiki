@@ -1,7 +1,5 @@
 每個API的傳回值均為一個型態為[Response](OnlineExamServer/OnlineExamSystemAPI/src/org/mislab/api/Response.java)的物件，檢視該Response內容的步驟如下：
 
-### API使用說明
-
 1. 檢視API傳回值
 
    如執行結果失敗，系統會將失敗原因儲存於code，content中的值為null。
