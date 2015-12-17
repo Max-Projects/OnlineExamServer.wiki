@@ -1,21 +1,22 @@
 ### 登入
-`login(String userName, String password)`
-
+* `login(String userName, String password)`
 ```
+Response:
 {
   "role": 角色 (enum Role),
   "user": 物件 (Teacher or Student)
 }
 ```
 
-`register(String userName, String password, Role role, String studentId, String email, int graduateYear, byte[] image)`
+* `register(String userName, String password, Role role, String studentId, String email, int graduateYear, byte[] image)`
 
-`forgetPassword(String userName)`
+* `forgetPassword(String userName)`
 
 ### 課程列表
-`queryCourses()`
+* `queryCourses()`
 
 ```
+Response:
 {
   "courses": [
     {
@@ -28,14 +29,15 @@
 }
 ```
 
-`createCourse(String courseName, int year, int semester, List<String> studentIds)`
+* `createCourse(String courseName, int year, int semester, List<String> studentIds)`
 
-`removeCourse(int courseId)`
+* `removeCourse(int courseId)`
 
 ### 課程頁面 (顯示該課程所有考試)
-`queryExams(int courseId)`
+* `queryExams(int courseId)`
 
 ```
+Response:
 {
   "exams": [
     {
@@ -48,13 +50,14 @@
 }
 ```
 
-`createExam(int courseId, String examName, List<Problem> problems, Timestamp begin, int durationInMinutes)`
+* `createExam(int courseId, String examName, List<Problem> problems, Timestamp begin, int durationInMinutes)`
 
-`removeExam(int courseId, int examId)`
+* `removeExam(int courseId, int examId)`
 
-`queryStudents(int courseId)`
+* `queryStudents(int courseId)`
 
 ```
+Response:
 {
   "students": [
     {
@@ -69,9 +72,10 @@
 ```
 
 ### 考試中
-`queryHistoryMessages(int courseId, int examId)`
+* `queryHistoryMessages(int courseId, int examId)`
 
 ```
+Response:
 {
   "messages": [
     {
@@ -84,11 +88,12 @@
 }
 ```
 
-`sendMessage(int courseId, int examId, String message)`
+* `sendMessage(int courseId, int examId, String message)`
 
-`getSnapshots(int courseId, int examId, String studentId)`
+* `getSnapshots(int courseId, int examId, String studentId)`
 
 ```
+Response:
 {
   "snapshots": [
     {
@@ -99,48 +104,51 @@
 }
 ```
 
-`requestCurrentSnapshot(int courseId, int examId, String studentId)`
+* `requestCurrentSnapshot(int courseId, int examId, String studentId)`
 
-`startMonitor(int courseId, int examId, String studentId)`
+* `startMonitor(int courseId, int examId, String studentId)`
 
-`stopMonitor(int courseId, int examId, String studentId)`
+* `stopMonitor(int courseId, int examId, String studentId)`
 
-`pauseExam(int courseId, int examId)`
+* `pauseExam(int courseId, int examId)`
 
-`resumeExam(int courseId, int examId)`
+* `resumeExam(int courseId, int examId)`
 
-`haltExam(int courseId, int examId)`
+* `haltExam(int courseId, int examId)`
 
-`extendExam(int courseId, int examId, int extendMinutes)`
+* `extendExam(int courseId, int examId, int extendMinutes)`
 
 ### 閱卷
-`getSourceCode(int courseId, int examId, int problemId, String  studentId)`
+* `getSourceCode(int courseId, int examId, int problemId, String  studentId)`
 
 ```
+Response:
 {
   "sourceCode": 程式碼 (String),
   "fileName": 檔案名稱 (String)
 }
 ```
 
-`getStudentResult(int courseId, int examId, int problemId, String studentId)`
+* `getStudentResult(int courseId, int examId, int problemId, String studentId)`
 
 ```
+Response:
 {
   "result": 執行結果 (String)
 }
 ```
 
-`scoreAndComment(int courseId, int examId, int problemId, String studentId, int score, String comment)`
+* `scoreAndComment(int courseId, int examId, int problemId, String studentId, int score, String comment)`
 
-`scoreAndComment(int courseId, int examId, String studentId, int score, String comment)`
+* `scoreAndComment(int courseId, int examId, String studentId, int score, String comment)`
 
-`finishScoring(int courseId, int examId)`
+* `finishScoring(int courseId, int examId)`
 
 ### 單次考試結果
-`queryExamAllResults(int courseId, int examId)` 查詢單一考試所有學生成績
+* `queryExamAllResults(int courseId, int examId)` 查詢單一考試所有學生成績
 
 ```
+Response:
 {
   "students": [
     {
@@ -153,9 +161,10 @@
 }
 ```
 
-`queryStudentExamHistory(int courseId, String studentId)` 查詢該生歷次考試結果
+* `queryStudentExamHistory(int courseId, String studentId)` 查詢該生歷次考試結果
 
 ```
+Response:
 {
   "id": 學號 (String),
   "name" 姓名 (String),
@@ -171,9 +180,10 @@
 ```
 
 ### 個人資料
-`getProfile()`
+* `getProfile()`
 
 ```
+Response:
 {
   "id": 學號 (String),
   "name": 姓名 (String),
@@ -183,17 +193,18 @@
 }
 ```
 
-`resetPassword(String oldPassword, String newPassword)`
+* `resetPassword(String oldPassword, String newPassword)`
 
-`getProfilePhoto()`
+* `getProfilePhoto()`
 
 ```
+Response:
 {
   "profilePhoto": 大頭貼 (byte[])
 }
 ```
 
-`resetProfilePhoto(byte[] image)`
+* `resetProfilePhoto(byte[] image)`
 
 ### 登出
-`logout()`
+* `logout()`
