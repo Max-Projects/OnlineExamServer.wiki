@@ -1,4 +1,4 @@
-每個API的傳回值均為一個型態為[Response](OnlineExamServer/OnlineExamSystemAPI/src/org/mislab/api/Response.java)的物件，檢視該Response內容的步驟如下：
+每個API的傳回值均為一個型態為[Response](OnlineExamServer/OnlineExamSystemAPI/src/org/mislab/api/Response.java)的物件，檢視該Response的步驟如下：
 
 1. 檢視API傳回值
 
