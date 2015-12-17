@@ -52,15 +52,20 @@
 `scoreAndComment(int courseId, int examId, int problemId, String studentId, int score, String comment)`
 
 `scoreAndComment(int courseId, int examId, String studentId, int score, String comment)`
+
 目前考試只有一題
 
 `finishScoring(int courseId, int examId)`
 
 ### 單次考試結果
 `queryExamAllResults(int courseId, int examId)`
+
 查詢單一考試所有學生成績
+
 `queryStudents(int courseId)`
+
 查詢該生歷次考試結果
+
 ### 個人資料
 `getProfile()`
 
