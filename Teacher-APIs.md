@@ -161,7 +161,9 @@ Response:
 }
 ```
 
-* `queryStudentExamHistory(int courseId, String studentId)` 查詢該生歷次考試結果
+* `queryStudentExamHistory(int courseId, String studentId)` 
+
+查詢該生歷次考試結果
 
 ```
 Response:
