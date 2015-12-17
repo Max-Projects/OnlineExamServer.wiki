@@ -1,21 +1,23 @@
 ### 登入
-`login(String userName, String password)`
+* `login(String userName, String password)`
 
 ```
+Response:
 {
   "role": 角色 (enum Role),
   "user": 物件 (Teacher or Student)
 }
 ```
 
-`register(String userName, String password, Role role, String studentId, String email, int graduateYear, byte[] image)`
+* `register(String userName, String password, Role role, String studentId, String email, int graduateYear, byte[] image)`
 
-`forgetPassword(String userName)`
+* `forgetPassword(String userName)`
 
 ### 考試列表
-`queryCourses()` christine現在沒有設定課程功能
+* `queryCourses()` christine現在沒有設定課程功能
 
 ```
+Response:
 {
   "courses": [
     {
@@ -28,9 +30,10 @@
 }
 ```
 
-`queryExams(int courseId)`
+* `queryExams(int courseId)`
 
 ```
+Response:
 {
   "exams": [
     {
@@ -43,14 +46,15 @@
 }
 ```
 
-`attendExam(int courseId, int examId)`
+* `attendExam(int courseId, int examId)`
 
 ### 考試中
-`submitSourceCode(int courseId, int examId, int problemId, String sourceCode, String sourceCodeFileName)`
+* `submitSourceCode(int courseId, int examId, int problemId, String sourceCode, String sourceCodeFileName)`
 
-`queryHistoryMessages(int courseId, int examId)`
+* `queryHistoryMessages(int courseId, int examId)`
 
 ```
+Response:
 {
   "messages": [
     {
@@ -63,26 +67,28 @@
 }
 ```
 
-`sendMessage(int courseId, int examId, String message)`
+* `sendMessage(int courseId, int examId, String message)`
 
-`sendSnapshot(int courseId, int examId, byte[] snapshot)`
+* `sendSnapshot(int courseId, int examId, byte[] snapshot)`
 
-`getTestData(int courseId, int examId, int problemId)`
+* `getTestData(int courseId, int examId, int problemId)`
 
 ```
+Response:
 {
   "input": 輸入 (String),
   "output": 輸出 (String)
 }
 ```
 
-`sendKeyEvent(int courseId, int examId, KeyEvent keyEvent)`
+* `sendKeyEvent(int courseId, int examId, KeyEvent keyEvent)`
 
 ### 考試結果
 
-`queryExamResults(int courseId, int examId)`
+* `queryExamResults(int courseId, int examId)`
 
 ```
+Response:
 {
   "score": 該次考試成績 (int),
   "comment": 該次考試評語 (String),
@@ -98,9 +104,10 @@
 ```
 
 ### 個人資料
-`getProfile()`
+* `getProfile()`
 
 ```
+Response:
 {
   "id": 學號 (String),
   "name": 姓名 (String),
@@ -110,17 +117,18 @@
 }
 ```
 
-`resetPassword(String oldPassword, String newPassword)`
+* `resetPassword(String oldPassword, String newPassword)`
 
-`getProfilePhoto()`
+* `getProfilePhoto()`
 
 ```
+Response:
 {
   "profilePhoto": 大頭貼 (byte[])
 }
 ```
 
-`resetProfilePhoto(byte[] image)`
+* `resetProfilePhoto(byte[] image)`
 
 ### 登出
-`logout()`
+* `logout()`
