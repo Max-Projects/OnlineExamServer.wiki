@@ -4,7 +4,7 @@
 
    如執行結果失敗，系統會將[失敗原因](OnlineExamServer/OnlineExamSystemAPI/src/org/mislab/api/ErrorCode.java)儲存於code，且content中的值為**null**。
 
-   如果執行結果為成功，code值則為OK，使用者可進行步驟2檢視儲存於content中的內容。
+   如果執行結果為成功，code值則為**OK**，使用者可進行步驟2檢視儲存於content中的內容。
 
    ```
    Response r = Users.login("admin", "admin");
@@ -19,6 +19,6 @@
 2. 檢視系統執行結果
    當系統執行成功，該API的執行結果將儲存於Response中的content，
 
-   由於content資料型態為java.util.Map<String, Object>，
+   由於content資料型態為 `java.util.Map<String, Object>`，
 
    使用者需以Map存取方式取得所需內容。
