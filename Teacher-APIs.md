@@ -20,6 +20,7 @@ Response:
 {
   "courses": [
     {
+      "id": 課程編號 (int),
       "courseName": 課程名稱 (String),
       "year": 學年度 (int),
       "semester": 學期 (int),
@@ -41,6 +42,7 @@ Response:
 {
   "exams": [
     {
+      "id": 考試編號 (int),
       "examName": 考試名稱 (String),
       "startTime": 開始時間 (Timestamp),
       "duration": 考試時長 (int)
