@@ -42,7 +42,6 @@ Response:
   "exams": [
     {
       "examName": 考試名稱 (String),
-      "examState": 考試狀態 (enum ExamState),
       "startTime": 開始時間 (Timestamp),
       "duration": 考試時長 (int)
     }, ...
