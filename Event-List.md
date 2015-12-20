@@ -7,13 +7,9 @@
 
     : startExam() -> (examId, studentId)
 
-  * UserFinishedExam 使用者結束考試 -- student to teacher
+  * UserFinishedExam 使用者結束考試 -- student to teacher (SUSPEND)
 
     : finishExam() -> userId
-
-  * UserAddedExam 使用者加入考試 (考試開始，新增學生後，學生進入考試) -- teacher to student
-
-    : joiningStudent() -> studentId
 
   * SubmitCode 交卷 -- student to teacher
 
@@ -23,7 +19,21 @@
 
     : getSystemStatus()
 
-### IdleEvent (student does not do anything for over 5 min - default setting)
+### NotifyEvent
+
+  * UserAddedExam 通知使用者加入考試 (考試開始，新增學生後，通知學生進入考試) -- teacher to student
+
+    : joiningStudent() -> studentId
+
+### MonitorEvent (monitor keystroke)
+
+  * startMonitoring() teacher -> student
+
+  * stopMonitoring() teacher -> student
+
+  * getkeyEvent() student -> teacher
+
+### IdleEvent (student does not do anything for over 5 min - default setting) (SUSPEND)
 
   * getStduentID() -> studentID
 
@@ -44,7 +54,7 @@
       getExtendPeriod() -> int (分鐘)
    Finished 結束 -- server to every user
 ```
-### ExamUpdateEvent
+### ExamUpdateEvent (SUSPEND)
   * getUpdates 更新考試題目 -- teacher to student
 
   : getUpdates() -> String
