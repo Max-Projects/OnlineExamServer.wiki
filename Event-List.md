@@ -31,7 +31,7 @@
 
   * stopMonitoring() teacher -> student
 
-  * getkeyEvent() student -> teacher
+  * getKeyEvent() student -> teacher
 
 ### IdleEvent (student does not do anything for over 5 min - default setting) (SUSPEND)
 
