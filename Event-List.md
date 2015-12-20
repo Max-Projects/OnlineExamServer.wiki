@@ -25,12 +25,11 @@
 
     : joiningStudent() -> studentId
 
-### MonitorEvent (monitor keystroke)
+### StartMonitoringEvent (monitor keystroke)
 
-  * startMonitoring() teacher -> student
+### StopMonitoring() teacher -> student
 
-  * stopMonitoring() teacher -> student
-
+### MonitorKeyEvent
   * getKeyEvent() student -> teacher
 
 ### IdleEvent (student does not do anything for over 5 min - default setting) (SUSPEND)
