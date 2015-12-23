@@ -32,6 +32,13 @@ Response:
 
 * `createCourse(String courseName, int year, int semester, List<String> studentIds)`
 
+```
+Response:
+{
+  "courseId": 課程編號 (int)
+}
+```
+
 * `removeCourse(int courseId)`
 
 ### 課程頁面 (顯示該課程所有考試)
@@ -57,9 +64,23 @@ Response:
 
 * `createExam(int courseId, String examName, Timestamp begin, int durationInMinutes)`
 
+```
+Response:
+{
+  "examId": 考試編號 (int)
+}
+```
+
 * `removeExam(int courseId, int examId)`
 
 * `createProblem(int courseId, int examId, Problem problem)`
+
+```
+Response:
+{
+  "problemId": 題目編號 (int)
+}
+```
 
 * `queryProblems(int courseId, int examId)`
 
