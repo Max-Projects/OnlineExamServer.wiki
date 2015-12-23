@@ -35,25 +35,51 @@ Response:
 * `removeCourse(int courseId)`
 
 ### 課程頁面 (顯示該課程所有考試)
+
 * `queryExams(int courseId)`
 
 ```
 Response:
 {
-  "exams": [
-    {
-      "id": 考試編號 (int),
-      "examName": 考試名稱 (String),
-      "startTime": 開始時間 (Timestamp),
-      "duration": 考試時長 (int)
-    }, ...
-  ]
+  code: OK (enum ErrorCode),
+  content: {
+    "exams": [
+      {
+        "examId": 考試編號 (int),
+        "examName": 考試名稱 (String),
+        "startTime": 開始時間 (Timestamp),
+        "duration": 考試時長 (int)
+      }, ...
+    ]
+  }
 }
 ```
 
 * `createExam(int courseId, String examName, List<Problem> problems, Timestamp begin, int durationInMinutes)`
 
 * `removeExam(int courseId, int examId)`
+
+* `queryProblems(int courseId, int examId)`
+
+```
+Response:
+{
+  code: OK (enum ErrorCode),
+  content: {
+    "exams": [
+      {
+        "problemId": 題目編號 (int),
+        "problemName": 題目名稱 (String),
+        "description": 題目敘述 (String)
+      }, ...
+    ]
+  }
+}
+```
+
+* `createProblem(int courseId, int examId, String problemName, String description, String testDataInput, String testDataOutput)`
+
+* `setTestData(int courseId
 
 * `queryStudents(int courseId)`
 
