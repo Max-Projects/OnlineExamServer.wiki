@@ -61,10 +61,28 @@ Response:
   content: {
     "exams": [
       {
+        "examId": 考試編號 (int),
         "examName": 考試名稱 (String),
-        "examState": 考試狀態 (enum ExamState),
         "startTime": 開始時間 (Timestamp),
         "duration": 考試時長 (int)
+      }, ...
+    ]
+  }
+}
+```
+
+* `queryProblems(int courseId, int examId)`
+
+```
+Response:
+{
+  code: OK (enum ErrorCode),
+  content: {
+    "exams": [
+      {
+        "problemId": 題目編號 (int),
+        "problemName": 題目名稱 (String),
+        "description": 題目敘述 (String)
       }, ...
     ]
   }
@@ -120,6 +138,7 @@ Response:
   content: null
 }
 ```
+
 * `sendSnapshot(int courseId, int examId, byte[] snapshot)`
 
 ```
@@ -129,6 +148,7 @@ Response:
   content: null
 }
 ```
+
 * `getTestData(int courseId, int examId, int problemId)`
 
 ```
