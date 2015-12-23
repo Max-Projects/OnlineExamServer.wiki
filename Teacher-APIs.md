@@ -55,9 +55,11 @@ Response:
 }
 ```
 
-* `createExam(int courseId, String examName, List<Problem> problems, Timestamp begin, int durationInMinutes)`
+* `createExam(int courseId, String examName, Timestamp begin, int durationInMinutes)`
 
 * `removeExam(int courseId, int examId)`
+
+* `createProblem(int courseId, int examId, Problem problem)`
 
 * `queryProblems(int courseId, int examId)`
 
