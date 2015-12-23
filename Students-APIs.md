@@ -156,8 +156,12 @@ Response:
 {
   code: OK (enum ErrorCode),
   content: {
-    "input": 輸入 (String),
-    "output": 輸出 (String)
+    "testdata": [
+      {
+        "input": 輸入 (String),
+        "output": 輸出 (String)
+      }, ...
+    ]
   }
 }
 ```
