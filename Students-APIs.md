@@ -12,7 +12,7 @@ Response:
 }
 ```
 
-* `register(String userName, String password, Role role, String studentId, String email, int graduateYear, byte[] image)`
+* `register(String userName, String password, String name, Role role, String studentId, String email, int graduateYear, byte[] image)`
 
 ```
 Response:
