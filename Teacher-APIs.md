@@ -77,8 +77,6 @@ Response:
 }
 ```
 
-* `setTestData(int courseId
-
 * `queryStudents(int courseId)`
 
 ```
