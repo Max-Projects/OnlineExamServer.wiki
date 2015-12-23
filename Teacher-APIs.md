@@ -77,8 +77,6 @@ Response:
 }
 ```
 
-* `createProblem(int courseId, int examId, String problemName, String description, String testDataInput, String testDataOutput)`
-
 * `setTestData(int courseId
 
 * `queryStudents(int courseId)`
