@@ -10,6 +10,8 @@ Response:
 
 * `register(String userName, String password, String name, Role role, String studentId, String email, int graduateYear, byte[] image)`
 
+老師的userId與userName相同
+
 * `forgetPassword(String userName)`
 
 ### 課程列表
