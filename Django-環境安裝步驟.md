@@ -4,7 +4,7 @@
 
 2. install django 1.8: **sudo pip3 install "django<1.9"**
 
-3. start a django project: **django-admin.py start project mysite**
+3. start a django project: **django-admin.py startproject mysite**
 
 4. install db: **python3 manage.py migrate**
 
