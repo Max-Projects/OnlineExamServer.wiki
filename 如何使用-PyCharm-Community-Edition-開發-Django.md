@@ -5,3 +5,5 @@ Steps to Use PyCharm Community Edition to develop Django
     1. locate the path of ‘manage.py’ and add it to the ‘Script’
     2. add ‘runserver’ to ’Script parameters:’ 
     3. mark the ‘Valkyrja’, where manage.py locates as ‘Source Root’ to solve those ‘unresolved reference’ error.
+
+Now, PyCharm should be ready to go ...
