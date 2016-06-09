@@ -1,0 +1,1 @@
+使用 Response 中的 getContent()，此方法會回傳一個 Map<String, Object>，詳細使用方式請參考 Wiki 中的 **測試範例**
