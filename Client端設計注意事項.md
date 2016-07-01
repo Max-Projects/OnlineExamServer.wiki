@@ -1,1 +1,1 @@
-* Chat 訊息顯示時，發送者必須在接收 event:new_message 中的訊息再顯示在本機的聊天室視窗中。
+* 聊天室顯示 Chat 訊息時，發送者必須在接收 EventType:Chat, EventAction:NewMessage 中的**訊息**再顯示在本機的聊天室視窗中，不可直接顯示，否則當接收Event時，需判斷是否為本機發送！
