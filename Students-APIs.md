@@ -78,7 +78,7 @@ Response:
 {
   code: OK (enum ErrorCode),
   content: {
-    "exams": [
+    "problems": [
       {
         "problemId": 題目編號 (int),
         "problemName": 題目名稱 (String),
