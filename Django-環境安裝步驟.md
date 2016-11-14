@@ -1,3 +1,5 @@
+## Ubuntu
+
 0. download OnlineExamServer source stored on GitHub, unzip the django src **(folder: Valkyria)** to the folder you like.
 
 1. install pip: **sudo apt-get install python3-pip**
@@ -14,3 +16,14 @@
 
 7. rebuild jar after ip is changed in Config.ip
 
+## macOS
+macOS doesn't have `apt-get`. 
+There is a package manager called [Homebrew](http://brew.sh/index_zh-tw.html) that is used instead.
+
+1. install Homebrew: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+
+2. install pip: `easy_install pip`
+
+3. install django1.8: `pip install "django<1.9"`
+
+(4, 5, 6, 7, and 8 as above)
