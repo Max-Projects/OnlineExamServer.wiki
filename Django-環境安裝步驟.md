@@ -24,6 +24,7 @@ There is a package manager called [Homebrew](http://brew.sh/index_zh-tw.html) th
 
 2. install pip: `easy_install pip`
 
-3. install django1.8: `pip install "django<1.9"`
+3. install django1.8: `pip install "django<1.9"`  
+   (As of django1.10, the `patterns` module has been removed, must be install 1.9 or previous version)
 
 (4, 5, 6, 7, and 8 as above)
